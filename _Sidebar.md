@@ -1,2 +1,2 @@
-1. [Home](github.com/hogeunyoo/weatherStation/wiki/home)
-2. [Convention](https://github.com/hogeunyoo/weatherStation/wiki/Convention)
+[1. Home](https://github.com/hogeunyoo/weatherStation/wiki/Home)
+[2. Convention](https://github.com/hogeunyoo/weatherStation/wiki/Convention)
