@@ -1,5 +1,4 @@
-#Git
+# Git
+## Commit message convention
 
-##Commit message convention
-
-##Python
+## Python
